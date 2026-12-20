@@ -194,6 +194,7 @@ main {
 }
 
 .primary {
+  transition: background-color 0.2s;
   border: 0;
   background: var(--accent-color);
   color: #171421;
