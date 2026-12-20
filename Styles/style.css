@@ -309,6 +309,10 @@ main {
   color: var(--accent-color);
 }
 
+.outline-button:hover {
+  border-color: var(--accent-color);
+}
+
 .habit-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
