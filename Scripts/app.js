@@ -249,7 +249,7 @@ function updateLevel() {
     document.getElementById('xpBar').style.width = xpInLevel + '%';
 }
 
-// График за последние 7 дней
+// График за неделю. Один столбец на каждый день
 function updateChart() {
     const chartElement = document.getElementById('bars');
     let chartHTML = '';
